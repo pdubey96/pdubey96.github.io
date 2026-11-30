@@ -101,7 +101,8 @@ the head of `index.html`. `talks.html` no longer exists.
 
 Content is kept in sync with `CV/academic/Prasanjit_Dubey_Academic_CV.tex`,
 which is the source of truth. Publications appear in the CV's exact wording,
-status and arXiv links, but are grouped by research line rather than by
+status and links (arXiv, or the journal's DOI once a paper is out), but are
+grouped by research line rather than by
 submission status: **Optimal Multiple Testing**, **Federated &
 Communication-Constrained Learning**, **Federated and Anytime-Valid Multiple
 Testing**, and **Statistical Machine Learning**. Within each group, papers run
@@ -112,8 +113,9 @@ leads its group for that reason. Workshop acceptances (the ML×OR workshop at Ne
 presentation, so each paper's badge keeps its main status. arXiv:2512.14131,
 which was merged into the JCGS paper, is its own entry here (after the JCGS
 paper, by arXiv date), at Prasanjit's request; the CV instead carries it inside
-the JCGS entry as a "[Companion paper]" line. All eleven arXiv
-IDs were verified against arxiv.org.
+the JCGS entry as a "[Companion paper]" line. All ten arXiv
+IDs were verified against arxiv.org. The JCGS paper, published online on
+23 November 2026, links its DOI (10.1080/10618600.2026.2766516).
 
 Deliberately **not** on the public site, though they are on the CV: the home
 address, the phone number, and per-course GPAs beyond the summary figures.
