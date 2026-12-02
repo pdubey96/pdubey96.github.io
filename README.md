@@ -104,7 +104,7 @@ which is the source of truth. Publications appear in the CV's exact wording,
 status and links (arXiv, or the journal's DOI once a paper is out), but are
 grouped by research line rather than by
 submission status: **Optimal Multiple Testing**, **Federated &
-Communication-Constrained Learning**, **Federated and Anytime-Valid Multiple
+Communication-Constrained Learning**, **Federated and Sequential Multiple
 Testing**, and **Statistical Machine Learning**. Within each group, papers run
 newest first by arXiv date (the CV orders its single list differently).
 Byzantine-Robust Federated RAG, posted as arXiv:2609.33037 in September 2026,
