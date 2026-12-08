@@ -137,8 +137,8 @@ change did not deploy.
 Every page therefore requests its assets with a version string:
 
 ```html
-<link rel="stylesheet" href="style.css?v=20261010" />
-<script src="script.js?v=20261010"></script>
+<link rel="stylesheet" href="style.css?v=20261207" />
+<script src="script.js?v=20261207"></script>
 ```
 
 **Bump that string whenever you change `style.css` or `script.js`**, in all six

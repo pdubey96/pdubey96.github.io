@@ -423,10 +423,11 @@ main { flex: 1 0 auto; width: 100%; max-width: var(--maxw); margin: 0 auto; padd
 .edu-detail li { margin-bottom: 0.2rem; }
 .edu-detail li:last-child { margin-bottom: 0; }
 
-.talk-title { font-size: 1.08rem; line-height: 1.4; margin: 0 0 0.35rem; }
-.talk-venue { color: var(--text-soft); font-size: 0.93rem; margin: 0 0 0.15rem; }
-.talk-venue + .pub-award { margin-top: 0.35rem; }
-.pub-award + .talk-venue { margin-top: -0.3rem; }
+/* Talks: one entry per presentation, venue first (as on the CV). */
+.talk-where { line-height: 1.45; margin: 0 0 0.2rem; }
+.talk-where strong { font-weight: 600; }
+.talk-paper { font-style: italic; color: var(--text-soft); font-size: 0.95rem; line-height: 1.45; margin: 0; }
+.talk-paper + .pub-award { margin-top: 0.3rem; }
 
 .award-text, .news-text { color: var(--text-soft); }
 
