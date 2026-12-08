@@ -107,6 +107,9 @@ submission status: **Optimal Multiple Testing**, **Federated &
 Communication-Constrained Learning**, **Federated and Sequential Multiple
 Testing**, and **Statistical Machine Learning**. Within each group, papers run
 newest first by arXiv date (the CV orders its single list differently).
+Papers not yet posted come last, in an **In Preparation** section (as on the
+CV), with a grey "In preparation" badge and no Paper link; keeping them last
+leaves the numbering of the posted papers, and of `research.html`, unchanged.
 Byzantine-Robust Federated RAG, posted as arXiv:2609.33037 in September 2026,
 leads its group for that reason. Workshop acceptances (the ML×OR workshop at NeurIPS
 2026) appear as a ★ line under the paper, the way the CV marks a
