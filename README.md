@@ -85,8 +85,9 @@ Things that are repeated, and so must be edited in more than one place:
 - **The top bar** is copied into all six pages. Edit them together; only the
   `aria-current="page"` attribute moves.
 - **Selected Papers** on Home repeats five hand-picked entries of
-  `publications.html` (BOOST, the JASA and JCGS papers, Federated Multiple
-  Testing with Quantized p-Values, LLmFPCA-detect). When one of them changes status, update both.
+  `publications.html` (BOOST, the JASA and JCGS papers, and the two ICLR 2027
+  papers, Certified Adaptive Refresh and Byzantine-Robust Federated RAG). When
+  one of them changes status, update both.
 - **Research & Professional Experience** appears on Home and on
   `experience.html`, word for word. Edit both.
   It is grouped by kind, Industry and then Sponsored Research, each newest
